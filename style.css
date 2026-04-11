@@ -67,4 +67,7 @@ button:active{
         width: 100%;
         margin: 10px 0;
     }
+    .o{
+        font-size: 60px;
+    }
 }
